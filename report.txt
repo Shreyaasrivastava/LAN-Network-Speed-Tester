@@ -1,0 +1,26 @@
+LAN SPEED TEST REPORT
+Created: 30-11-2026 22:48
+Server: localhost:5000
+----------------------------------------
+Total tests   : 15
+Upload tests  : 10  (avg 2267.90 Mbps)
+Download tests: 5  (avg 1491.09 Mbps)
+Fastest: 3998.80 Mbps
+Slowest: 310.29 Mbps
+----------------------------------------
+All tests:
+1. 30-11-2026 22:29:27 | Upload   |   1 MB | 0.03 s | 310.29 Mbps
+2. 30-11-2026 22:29:35 | Upload   |   5 MB | 0.06 s | 647.85 Mbps
+3. 30-11-2026 22:29:43 | Upload   |  10 MB | 0.05 s | 1695.98 Mbps
+4. 30-11-2026 22:29:48 | Upload   |  50 MB | 0.16 s | 2569.81 Mbps
+5. 30-11-2026 22:29:55 | Upload   | 100 MB | 0.20 s | 3998.80 Mbps
+6. 30-11-2026 22:30:10 | Upload   |   1 MB | 0.01 s | 1353.43 Mbps
+7. 30-11-2026 22:30:14 | Upload   |   5 MB | 0.01 s | 2880.31 Mbps
+8. 30-11-2026 22:30:18 | Upload   |  10 MB | 0.04 s | 2014.81 Mbps
+9. 30-11-2026 22:30:22 | Upload   |  50 MB | 0.12 s | 3292.28 Mbps
+10. 30-11-2026 22:30:28 | Upload   | 100 MB | 0.20 s | 3915.44 Mbps
+11. 30-11-2026 22:30:29 | Download | 100 MB | 0.38 s | 2100.84 Mbps
+12. 30-11-2026 22:30:35 | Download |  50 MB | 0.21 s | 1878.60 Mbps
+13. 30-11-2026 22:30:40 | Download |  10 MB | 0.05 s | 1508.29 Mbps
+14. 30-11-2026 22:30:45 | Download |   5 MB | 0.03 s | 1319.67 Mbps
+15. 30-11-2026 22:30:50 | Download |   1 MB | 0.01 s | 648.06 Mbps
